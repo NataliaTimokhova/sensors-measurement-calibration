@@ -1,0 +1,12 @@
+N2. 
+A target is moving in a plane. 
+It is observed by two detectors. 
+Each detector monitors the position vs time. 
+The first file, y1_observations.txt, contains the positions as measured by the first sensor. 
+The file y2_observations.txt, contains the positions as measured by the second sensor. 
+The sample time of the sensors is 0.1 s. 
+The sensor readings are independent (noise uncorrelated) and the standard deviation of the noise is 7. 
+The initial position is close to origin. 
+Use a constant velocity Kalman filter to determine the position of the target as a function of time. 
+How does the position chage with time and what is the final position?  
+Explain in words, equations, figures, and matlab code how you solvet the problem.   
