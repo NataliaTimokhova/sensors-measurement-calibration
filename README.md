@@ -7,34 +7,54 @@
 
 ## Overview
 
-This repository contains my coursework in Sensors and Measurement Technology at the University of Gävle.
+This repository contains numerical coursework in Sensors and Measurement Technology at the University of Gävle.
 
-The work focuses on sensor calibration, measurement uncertainty, statistical analysis, parameter estimation, and the processing of noisy sensor data. The exercises combine mathematical methods with practical engineering applications.
+The work focuses on sensor calibration, measurement uncertainty, parameter estimation, sensor fusion, and signal processing. MATLAB is used to implement numerical methods, analyze experimental data, and visualize results.
 
-## Topics Covered
+## Technical Topics
 
 - Sensor calibration and measurement systems
 - Measurement noise, variance, and covariance
 - Linear Least Squares (LS) and Weighted Least Squares (WLS)
-- Parameter estimation from multiple sensor measurements
-- Sensor fusion and Kalman filtering
-- Statistical detection, ROC analysis, and sensor validation
-- MATLAB-based numerical analysis and visualization
+- Parameter estimation from multichannel sensor measurements
+- Kalman filtering and recursive state estimation
+- Sensor fusion and target tracking
+- Detection theory, ROC analysis, and sensor validation
 
 ## Numerical Assignments
 
-### N1 — Linear Parameter Estimation and Calibration
+### N1 — Linear Estimation and Calibration Using LS and WLS
 
-Application of Least Squares and Weighted Least Squares to estimate unknown parameters from noisy multichannel measurements.
+Estimation of unknown parameters from noisy multichannel measurements using Linear Least Squares and Weighted Least Squares.
 
-The analysis includes measurement noise covariance estimation and the use of covariance information to improve parameter estimation.
+The exercise examines measurement noise covariance, correlations between measurement channels, and the influence of measurement uncertainty on parameter estimation.
 
-Additional assignments will be added to this repository as they are completed.
+**Key skills:** Parameter estimation, covariance analysis, LS/WLS, MATLAB.
+
+### N2 — Sensor Fusion and Target Tracking Using a Kalman Filter
+
+Estimation of a moving target's position and velocity using noisy measurements from two position sensors.
+
+A constant velocity Kalman filter is implemented in MATLAB to combine sensor data, estimate motion over time, quantify position uncertainty, and validate the filter using innovation statistics.
+
+**Key skills:** Sensor fusion, Kalman filtering, state-space modeling, target tracking, uncertainty analysis.
 
 ## Tools and Documentation
 
-The numerical work is implemented in MATLAB Live Scripts (`.mlx`). PDF reports document the equations, code, figures, results, and conclusions.
+The numerical exercises are implemented using MATLAB Live Scripts (`.mlx`).
+
+Each assignment is organized in a separate folder containing the MATLAB implementation, input data, and a PDF report documenting the mathematical model, methodology, figures, results, and conclusions.
+
+## Engineering Applications
+
+The numerical methods demonstrated in this repository are relevant to:
+
+- Sensor calibration and measurement engineering
+- Industrial testing and sensor validation
+- Signal processing and measurement uncertainty analysis
+- Sensor fusion and motion tracking
+- Algorithm development for sensor-based systems
 
 ## Academic Context
 
-This repository documents coursework completed for educational purposes at the University of Gävle.
+This repository documents coursework completed at the University of Gävle for educational purposes.
