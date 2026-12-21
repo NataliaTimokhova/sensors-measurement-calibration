@@ -9,7 +9,7 @@
 
 This repository contains numerical coursework in Sensors and Measurement Technology at the University of Gävle.
 
-The work focuses on sensor calibration, measurement uncertainty, parameter estimation, sensor fusion, and signal processing. MATLAB is used to implement numerical methods, analyze experimental data, and visualize results.
+The work focuses on sensor calibration, measurement uncertainty, parameter estimation, sensor fusion, signal processing, and statistical detection. MATLAB is used to implement numerical methods, analyze experimental data, and visualize results.
 
 ## Technical Topics
 
@@ -19,7 +19,9 @@ The work focuses on sensor calibration, measurement uncertainty, parameter estim
 - Parameter estimation from multichannel sensor measurements
 - Kalman filtering and recursive state estimation
 - Sensor fusion and target tracking
-- Detection theory, ROC analysis, and sensor validation
+- Detection theory and binary hypothesis testing
+- Receiver Operating Characteristic (ROC) analysis
+- Sensor validation, defect detection, and performance evaluation
 
 ## Numerical Assignments
 
@@ -39,6 +41,14 @@ A constant velocity Kalman filter is implemented in MATLAB to combine sensor dat
 
 **Key skills:** Sensor fusion, Kalman filtering, state-space modeling, target tracking, uncertainty analysis.
 
+### N3 — Sensor Selection Using Detection Theory and ROC Analysis
+
+Evaluation of five sensors for detecting broken resistors in an industrial manufacturing process.
+
+Detection thresholds, probabilities of detection and false alarm, and ROC curves are analyzed to identify the least expensive sensor satisfying the required performance criteria.
+
+**Key skills:** Detection theory, ROC analysis, hypothesis testing, statistical classification, sensor validation, quality control.
+
 ## Tools and Documentation
 
 The numerical exercises are implemented using MATLAB Live Scripts (`.mlx`).
@@ -50,7 +60,8 @@ Each assignment is organized in a separate folder containing the MATLAB implemen
 The numerical methods demonstrated in this repository are relevant to:
 
 - Sensor calibration and measurement engineering
-- Industrial testing and sensor validation
+- Industrial testing and automated quality control
+- Sensor validation and defect detection
 - Signal processing and measurement uncertainty analysis
 - Sensor fusion and motion tracking
 - Algorithm development for sensor-based systems
